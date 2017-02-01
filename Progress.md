@@ -1,1 +1,8 @@
-Welcome to the task-flow wiki!
+# 2017-02-01 (WED)
+
+* `PingResource` 를 만들었다.
+ * org.glassfish.jersey.containers:jersey-container-servlet:2.25
+* web server 를 띄우고 싶은데, 어떤 선택을 내리는게 좋을지 고민이다.
+ * [Jersey User Guide](https://jersey.java.net/documentation/latest/user-guide.html#deployment.http) 에 HTTP Server 에 대한 부분이 있다.
+ * 5가지 선택지가 있는데 어떤 기준으로 선택해야할지 모르겠다.
+ * 밑에보면 servlet container 로서 배포하는건 선택지가 따로 더 있다.
