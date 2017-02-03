@@ -11,3 +11,8 @@
 # 2017-02-02 (THU)
 
 * CoucbBase 를 설치해봤다.
+
+# 2017-02-03 (FRI)
+
+* Facebook authentication 으로만 가입/로그인하는 간단한 프로세스를 생각했다.
+* Jersey 에 결합할만한 참고할만한 자료나 라이브러리가 있을까 싶어 찾아봤다. 마땅히 라이브러리가 있어보이지는 않고, [블로그 포스트](http://javapapers.com/java/java-facebook-login-with-oauth-authentication/)를 하나 찾았다.
